@@ -1,0 +1,35 @@
+.content {
+    justify-content: center;
+    background-color: var(--gray-500);
+    
+    
+    .cards {
+        background: var(--gray-400);
+        padding: 45px 45px 70px;
+        border-radius: 20px;
+        width: 350px;
+    }
+    
+    .cards-place {
+        max-width: 790px;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 90px;
+        row-gap: 60px;
+        padding-block: 100px 110px;
+        object-fit: contain;
+
+
+    }
+    h2 {
+        font: var(--h2);
+        color: white;
+        padding-block: 24px;
+    }
+    img {
+        border-radius: 20px;
+        width: 260px;
+    }
+    p {
+        font: 16px var(--font-family-2) ;
+    }
+}

@@ -1,0 +1,59 @@
+
+
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+a {
+  margin: 0;
+  font-size: 100%;
+  font-weight: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+.header {
+  height: 100vh;
+}
+
+/* adicione as regras CSS para o título da pagina */
+
+.grid{
+    display: grid;
+}
+
+.grid-flow-col{
+    grid-auto-columns: column;
+}
+
+.flex {
+    display: flex;
+}
+
+
+
+/* adicionar regras CSS para cartões/cards e seu conteúdo aqui */
+
+.footer {
+  display: flex;
+  /* adicione aqui as regras restantes */
+}
+
+/* adicionar uma regra CSS para a assinatura do rodapé */
+
+
+:root {
+--font-family-1: "Permanent Marker", sans-serif;
+--font-family-2: "Inter", sans-serif;
+--h1: 140px/140px var(--font-family-1);
+--gray-400: #292C34;
+--h2: 24px var(--font-family-1);
+--gray-500: #16181D;
+}

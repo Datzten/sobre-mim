@@ -1,0 +1,12 @@
+header {
+    background-image: url(/images/Background_Contacts.png);
+    background-size: cover;
+    .overlay {
+        font: var(--h1);
+        text-transform: uppercase;
+        max-width: 1240px;
+        color: white;
+        margin: auto;
+        text-align: center;
+    }
+}
