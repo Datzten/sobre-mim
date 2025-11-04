@@ -33,3 +33,14 @@
         font: 16px var(--font-family-2) ;
     }
 }
+
+.footer {
+    background-image: url(/images/Background_Contacts.png);
+    background-size: cover;
+    p{
+        color: white;
+        margin: auto;
+        font: 24px var(--font-family-2);
+        padding-block: 150px 150px;
+    }
+}
